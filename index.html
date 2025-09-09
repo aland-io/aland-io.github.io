@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aland</title>
+  <meta name="description" content="ماڵپەری فری بۆ Aland">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="سەرەتا">
+      <span id="siteLogo">Aland</span>
+    </a>
+    <nav class="nav" aria-label="گەشتکردن">
+      <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu">≡</button>
+      <ul id="navMenu" class="nav__menu">
+        <li><a href="#home">سەرەتا</a></li>
+        <li><a href="#services">خزمەتگوزارییەکان</a></li>
+        <li><a href="#portfolio">کارەکان</a></li>
+        <li><a href="#about">دەربارە</a></li>
+        <li><a href="#contact">پەیوەندی</a></li>
+      </ul>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" aria-label="گۆڕینی دۆخ">🌓</button>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="hero__content container">
+      <h1 id="heroTitle">بەخێربێیت بۆ Aland</h1>
+      <p id="heroSubtitle">ئەمە ماڵپەری تایبەتی Aland ـە، دەتوانیت دواتر دەستکاری بکەیت.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn">پەیوەندی بکە</a>
+        <a href="#portfolio" class="btn btn--outline">بینینی کارەکان</a>
+      </div>
+    </div>
+  </main>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section__title">خزمەتگوزارییەکان</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>دیزاین</h3>
+          <p>دیزاینی وێب و بەرنامە بە مێتۆدی مدرن.</p>
+        </article>
+        <article class="card">
+          <h3>پەرەپێدان</h3>
+          <p>پەرەپێدانی وێبسایت بە کارایی بەرز.</p>
+        </article>
+        <article class="card">
+          <h3>SEO</h3>
+          <p>باشترکردنی لەبارکێشە و گەیشتن بە بینەر.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container about">
+      <div>
+        <h2 class="section__title">دەربارەی Aland</h2>
+        <p id="aboutText">
+          ئەمە بەشێکی دەربارەی Aland ـە، دەتوانیت دواتر دەستکاری بکەیت و زانیاری زیاد بکەیت.
+        </p>
+      </div>
+      <img class="about__img" src="https://picsum.photos/400/300?random=10" alt="وێنەی Aland">
+    </div>
+  </section>
+
+  <section id="contact" class="section section--alt">
+    <div class="container">
+      <h2 class="section__title">پەیوەندی بکە لەگەڵ Aland</h2>
+      <form id="contactForm" class="contact-form" action="#" method="post" onsubmit="handleContact(event)">
+        <label for="name">ناو</label>
+        <input id="name" name="name" required placeholder="ناوی خۆت" />
+        <label for="email">ئیمەیل</label>
+        <input id="email" name="email" type="email" required placeholder="name@example.com" />
+        <label for="message">پەیام</label>
+        <textarea id="message" name="message" rows="4" required placeholder="پەیامت بنووسە"></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn">ناردن</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Aland — هەموو مافەکان پارێزراون.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
