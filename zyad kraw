@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+<meta charset="UTF-8">
+<title>وێبسایتی من - پیشرفته</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic&display=swap" rel="stylesheet">
+<!-- CodeMirror CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.css">
+<style>
+
+    body {
+
+      font-family: 'Noto Sans Arabic', sans-serif;
+
+      padding: 20px;
+
+      background-color: #f5f5f5;
+
+      direction: rtl;
+
+    }
+
+    section {
+
+      background-color: #fff;
+
+      padding: 15px;
+
+      margin-bottom: 20px;
+
+      border-radius: 8px;
+
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+
+    }
+
+    h1, h2 {
+
+      color: #333;
+
+    }
+
+    textarea {
+
+      width: 100%;
+
+      font-family: 'Noto Sans Arabic', sans-serif;
+
+    }
+
+    a {
+
+      color: #0066cc;
+
+      text-decoration: none;
+
+    }
+
+    a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    img, video {
+
+      display: block;
+
+      margin-top: 10px;
+
+      margin-bottom: 10px;
+
+      max-width: 100%;
+
+    }
+</style>
+</head>
+<body>
+<h1>بەخێربێیت بۆ وێبسایتی من - پیشرفته</h1>
+<p>ئێرە دەتوانیت هەموو شتێکی تایبەتی زیاد بکەیت، وێنە، فایل، ڤیدیۆ، دەنگ، کۆد و چەناڵی یوتیوب ببینیت.</p>
+<!-- وێنەکان -->
+<section>
+<h2>وێنە</h2>
+<img src="images/photo1.jpg" alt="وێنەی نمونە" width="400">
+</section>
+<!-- فایلەکان -->
+<section>
+<h2>فایل</h2>
+<a href="files/myfile.pdf" download>داگرتنی فایل PDF</a>
+</section>
+<!-- ئیدیتۆری تایپ -->
+<section>
+<h2>ئیدیتۆری تایپ</h2>
+<textarea rows="5" placeholder="لێرە نووسین بنووسە..."></textarea>
+<br>
+<button onclick="saveText()">پاشەکەوت</button>
+</section>
+<script>
+
+  function saveText() {
+
+    let text = document.querySelector("textarea").value;
+
+    alert("نووسراوەکەت: \n" + text);
+
+  }
+</script>
+<!-- ئیدیتۆری کۆد (CodeMirror) -->
+<section>
+<h2>ئیدیتۆری کۆد</h2>
+<textarea id="code" name="code">// لێرە کۆد بنووسە...</textarea>
+</section>
+<!-- CodeMirror JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/javascript/javascript.min.js"></script>
+<script>
+
+  var editor = CodeMirror.fromTextArea(document.getElementById("code"), {
+
+    lineNumbers: true,
+
+    mode: "javascript",
+
+    theme: "default",
+
+    viewportMargin: Infinity
+
+  });
+</script>
+<!-- ڤیدیۆ -->
+<section>
+<h2>ڤیدیۆ</h2>
+<video width="600" controls>
+<source src="videos/movie.mp4" type="video/mp4">
+
+    براوزەرەکەت لە ڤیدیۆ پشتگیری ناکات.
+</video>
+</section>
+<!-- دەنگ -->
+<section>
+<h2>دەنگ</h2>
+<audio controls>
+<source src="audio/song.mp3" type="audio/mpeg">
+
+    براوزەرەکەت لە دەنگ پشتگیری ناکات.
+</audio>
+</section>
+<!-- چەناڵ یوتیوب -->
+<section>
+<h2>سەردانی چەناڵی یوتیوبی Lawand-Jaf بکە</h2>
+<a href="https://www.youtube.com/@Lawand-Jaf" target="_blank">
+<img src="https://i.ytimg.com/vi_webp/dQw4w9WgXcQ/maxresdefault.webp" alt="چەناڵی Lawand-Jaf" width="300">
+</a>
+</section>
+</body>
+</html>
+ 
